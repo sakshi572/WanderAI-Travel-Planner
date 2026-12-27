@@ -1,0 +1,41 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Testing & Linting
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+
+# Environment & Secrets
+.env
+.env.local
+.streamlit/secrets.toml
+
+# Local Data, Vector Store & SQLite DB
+data/raw/*
+data/processed/*
+data/chroma_db/*
+data/eval/*
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/chroma_db/.gitkeep
+!data/eval/.gitkeep
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

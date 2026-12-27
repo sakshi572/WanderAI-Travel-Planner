@@ -1,0 +1,20 @@
+{
+  "note": "Starter evaluation queries matching standard English Wikivoyage section headings (See, Eat, Get around, Budget, Sleep, Stay safe). Only run evaluation after ingesting these destinations into ChromaDB. No benchmark scores are stored here until you actually run the evaluation.",
+  "queries": [
+    {"city": "Jaipur", "query": "What forts and palaces are must-see attractions in Jaipur?", "expected_section": "See"},
+    {"city": "Jaipur", "query": "What local Rajasthani food should I try in Jaipur?", "expected_section": "Eat"},
+    {"city": "Jaipur", "query": "How do I travel around Jaipur using metro or auto-rickshaw?", "expected_section": "Get around"},
+    {"city": "Goa", "query": "Which beaches and water activities are popular in Goa?", "expected_section": "Do"},
+    {"city": "Goa", "query": "Where should budget travelers eat Goan seafood?", "expected_section": "Eat"},
+    {"city": "Kochi", "query": "What heritage sites are in Fort Kochi?", "expected_section": "See"},
+    {"city": "Kyoto", "query": "Which temples and shrines are recommended in Kyoto?", "expected_section": "See"},
+    {"city": "Kyoto", "query": "How do buses and trains work for getting around Kyoto?", "expected_section": "Get around"},
+    {"city": "Tokyo", "query": "What safety advice should visitors keep in mind in Tokyo?", "expected_section": "Stay safe"},
+    {"city": "Paris", "query": "Which museums and landmarks should I visit in Paris?", "expected_section": "See"},
+    {"city": "Paris", "query": "How does the Paris Metro ticket system work?", "expected_section": "Get around"},
+    {"city": "Bangkok", "query": "What street food dishes are popular in Bangkok?", "expected_section": "Eat"},
+    {"city": "Singapore", "query": "Where can I find affordable hawker food in Singapore?", "expected_section": "Eat"},
+    {"city": "Rome", "query": "What ancient historical monuments are in Rome?", "expected_section": "See"},
+    {"city": "Amsterdam", "query": "How do visitors cycle or use trams in Amsterdam?", "expected_section": "Get around"}
+  ]
+}
